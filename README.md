@@ -6,7 +6,7 @@ A stateful, multi-turn Research Assistant built with **LangGraph** featuring pla
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/alehyer/langgraph-research-agent
    cd langgraph-research-agent
    ```
 2. Create a virtual environment and install dependencies:
